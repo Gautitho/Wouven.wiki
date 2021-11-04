@@ -1,3 +1,3 @@
 Welcome to the Wouven wiki!
 
-[Liste des sorts](sort_list)
+[Liste des sorts](wiki/sort_list)
