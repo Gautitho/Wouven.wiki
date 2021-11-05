@@ -1,5 +1,11 @@
 # Liste des sorts
 
+Pour ajouter un sort il faut :
+* Ajouter une entree dans le json (data/spells.json)
+* Ajouter deux images :
+  * La description (img/spells/desc/nom.png). Format : 700x200px
+  * L'icone (img/spells/icon/nom.png). Format : 200x200px
+
 - [Liste des sorts](#liste-des-sorts)
   - [1. Race IOP :](#1-race-iop-)
     - [1.1. Sorts commun:](#11-sorts-commun)
